@@ -1,0 +1,61 @@
+body {
+  background: #f3f5f2;
+  color: #242a24;
+  min-height: 100vh;
+}
+
+header a,
+nav a {
+  color: #285d38;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: linear-gradient(135deg, #dcebd8, #f8f2d8);
+  border-radius: 1rem;
+  padding: 5rem 1rem;
+  text-align: center;
+}
+
+.advantages {
+  margin: 2rem auto;
+  max-width: 1200px;
+}
+
+.advantages .bg-secondary {
+  height: 100%;
+}
+
+.footer {
+  min-height: 80px;
+  width: 100%;
+  margin: 0;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.form-card {
+  max-width: 620px;
+  background: #fff;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 576px) {
+  .form-card {
+    padding: 1.25rem;
+  }
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Языковой портал</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="d-flex flex-column align-items-center">
+  <header class="d-flex gap-4 justify-content-between align-items-center p-3 w-100" style="max-width: 1200px;">
+    <a href="index.html"><img src="media/png-clipart-world-language-foreign-language-language-arts-abcd-logo-foreign-language.png"
+        width="70" height="70" alt="logo"></a>
+    <nav class="d-flex gap-5">
+      <a class="fs-4" href="index.html">О нас</a>
+      <a class="fs-4" href="kursi.html">Курсы</a>
+    </nav>
+    <a href="zapis.php" class="btn btn-success">Записаться</a>
+  </header>
+  <main>
+    <div class="hero w-100 d-flex flex-column align-items-center my-5">
+      <h1 class="fs-2">Язык — ключ к миру без границ</h1>
+      <a href="zapis.php" class="btn btn-success">Записаться</a>
+    </div>
+    <div class="advantages w-100">
+      <h2 class="text-center">Курсы</h2>
+      <div class="row row-cols-1 row-cols-md-2 mx-4">
+        <div class="d-flex flex-column p-2">
+          <div class="bg-secondary rounded p-3">
+            <img src="media/english.jpg" class="w-100 mb-2" alt="">
+            <p class="text-light" style="font-size: 1.1rem;">Английский язык от 500 руб.</p>
+            <p class="text-light">Практический курс для общения, учёбы и работы. Программа подбирается под текущий уровень.</p>
+          </div>
+        </div>
+        <div class="col p-2">
+          <div class="bg-secondary rounded p-3">
+            <img src="media/kitaiskii.jpg" class="w-100 mb-2" alt="">
+            <p class="text-light" style="font-size: 1.1rem;">Китайский язык от 700 руб.</p>
+          </div>
+        </div>
+        <div class="col p-2">
+          <div class="bg-secondary rounded p-3">
+            <img src="media/italian.jpg" class="w-100 mb-2" alt="">
+            <p class="text-light" style="font-size: 1.1rem;">Итальянский язык от 650 руб.</p>
+          </div>
+        </div>
+        <div class="col p-2">
+          <div class="bg-secondary rounded p-3">
+            <img src="media/ispaniol.jpg" class="w-100 mb-2" alt="">
+            <p class="text-light" style="font-size: 1.1rem;">Испанский язык от 600 руб.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="advantages w-100">
+      <h2 class="text-center">Подробнее о курсах</h2>
+      <div class="row row-cols-1 row-cols-md-3 mx-4">
+        <div class="d-flex flex-column p-2">
+          <div class="bg-secondary rounded p-3">
+            <p class="text-light" style="font-size: 1.1rem;">Китайский язык -интенсивный онлайн курс, который подходит
+              людям любого возраста, желающим свободно общаться на одном из самых перспективных языков мира.</p>
+          </div>
+        </div>
+        <div class="col p-2">
+          <div class="bg-secondary rounded p-3">
+            <p class="text-light" style="font-size: 1.1rem;">Итальянский язык - курс для людей, отправляющихся в
+              путешествие по Италии, Швейцарии, Сан-Марино или Ватикану. Владея итальянским языком, Вы всегда сможете
+              сориентироваться в сложных ситуациях во время туристической поездки и будете чувствовать себя уверенно.
+            </p>
+          </div>
+        </div>
+        <div class="col p-2">
+          <div class="bg-secondary rounded p-3">
+            <p class="text-light" style="font-size: 1.1rem;">Испанский язык - интенсивный курс онлайн обучения для тех,
+              кто желает разговаривать на иностранном языке свободно и без акцента. </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="d-flex flex-column justify-content-center align-items-center">
+      <div
+        class="d-flex flex-column justify-content-center align-items-center bg-secondary m-2 p-2 text-light rounded gap-3">
+        <h4 class="text-center">Калькулятор</h4>
+        <div class="w-100">
+          <p>Выберите Язык</p>
+          <select name="" id="select1" class="w-100">
+            <option value="angl">Английский язык</option>
+            <option value="kit">Китайский язык</option>
+            <option value="ital">Итальянский язык</option>
+            <option value="ispan">Испанский язык</option>
+          </select>
+        </div>
+        <div class="w-100">
+          <p>Длительность занятия</p>
+          <select id="duration" class="form-select">
+            <option value="60">60 минут</option>
+            <option value="90">90 минут</option>
+          </select>
+        </div>
+        <div class="w-100">
+          <p>Выберите тариф</p>
+          <select id="select2" class="form-select">
+            <option value="nach">выгодный</option>
+            <option value="comf">комфортный</option>
+            <option value="profi">усиленный</option>
+          </select>
+        </div>
+        <div>
+          <p>Количество занятий</p>
+        <input id="input" class="form-control" type="number" min="8" max="15" value="8">
+        </div>
+        <button onclick="Calculate()" class="w-100 btn btn-success">Посчитать стоимость</button>
+      <p id="price" aria-live="polite">Цена появится здесь</p>
+      </div>
+    </div>
+  </main>
+  <footer class="row bg-secondary footer align-items-center">
+    <div class="col text-center text-light">
+      Пушкина 67
+    </div>
+    <div class="col text-center text-light">
+      +7 (900) 000-00-00
+    </div>
+    <div class="col text-center text-light">
+      info@language-portal.ru
+    </div>
+  </footer>
+
+  <script>
+    const uslugi = {
+      angl: {
+        nach:500,
+        comf:550,
+        profi:650
+      },
+      kit: {
+        nach:700,
+        comf:760,
+        profi:820
+      },
+      ital: {
+        nach:650,
+        comf:720,
+        profi:800
+      },
+      ispan: {
+        nach:600,
+        comf:700,
+        profi:780
+      }
+    }
+
+
+    const Calculate = () => {
+      const value1 = document.getElementById('select1').value
+      const value2 = document.getElementById('select2').value
+      const value3 = document.getElementById('input').value
+      const duration = Number(document.getElementById('duration').value)
+      const el = document.getElementById('price')
+
+      const count = Number(value3)
+      if (!Number.isInteger(count) || count < 8 || count > 15) {
+        el.textContent = 'Укажите от 8 до 15 занятий'
+        return
+      }
+      el.textContent = `Примерная стоимость: ${Math.round(uslugi[value1][value2] * count * duration / 60)} руб.`
+    }   
+  </script>
+</body>
+
+</html>

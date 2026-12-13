@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS language_center CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE language_center;
+
+CREATE TABLE IF NOT EXISTS trial_lessons (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(150) NOT NULL,
+    phone VARCHAR(30) NOT NULL,
+    email VARCHAR(150) NOT NULL,
+    course VARCHAR(40) NOT NULL,
+    consent TINYINT(1) NOT NULL DEFAULT 1,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
